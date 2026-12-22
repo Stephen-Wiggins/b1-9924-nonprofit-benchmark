@@ -1,0 +1,54 @@
+[
+  {
+    "id": "supporter",
+    "nameZh": "Supporter 湿地守护友",
+    "nameEn": "Wetland Supporter",
+    "monthlyPriceRmb": 200,
+    "annualMonthlyPriceRmb": 160,
+    "perksZh": [
+      "每月认养 8 株海岸红树幼苗",
+      "季度电子水文与鸟类回访简报",
+      "公开透明台账电子编号查询"
+    ],
+    "perksEn": [
+      "8 native mangrove saplings funded monthly",
+      "Quarterly hydrology & avian telemetry digest",
+      "Public transparent ledger ID lookup"
+    ]
+  },
+  {
+    "id": "steward",
+    "nameZh": "Steward 蓝碳巡护人",
+    "nameEn": "Blue-Carbon Steward",
+    "popular": true,
+    "monthlyPriceRmb": 1000,
+    "annualMonthlyPriceRmb": 800,
+    "perksZh": [
+      "每月认养 40 株红树苗并附 GIS 坐标卡",
+      "半年度无人机多光谱复绿航拍报告",
+      "优先预约实地科考与海岸清理日"
+    ],
+    "perksEn": [
+      "40 saplings monthly with synthetic GIS plot tag",
+      "Semi-annual drone multispectral canopy report",
+      "Priority field expedition & cleanup booking"
+    ]
+  },
+  {
+    "id": "patron",
+    "nameZh": "Patron 流域共建伙伴",
+    "nameEn": "Watershed Patron",
+    "monthlyPriceRmb": 5000,
+    "annualMonthlyPriceRmb": 4000,
+    "perksZh": [
+      "每月资助 200 株育苗与 0.25 ha 潮滩修复",
+      "独立冠名示范样方与 ESG 合规证明",
+      "年度基金会理事会简报与实地验收"
+    ],
+    "perksEn": [
+      "200 saplings + 0.25 ha tidal restoration monthly",
+      "Named pilot plot & verified ESG audit certificate",
+      "Annual board impact briefing & field audit"
+    ]
+  }
+]
